@@ -1,0 +1,22 @@
+[
+  {
+    "id": "12200219-c016-49e8-a56c-fee1dfa409e1",
+    "userId": "4b8fb8ed-ce0d-4848-b36b-a723216272d9",
+    "title": "Food",
+    "amount": 499.99,
+    "category": "Food",
+    "date": "2026-04-18T00:00:00.000Z",
+    "notes": "test",
+    "createdAt": "2026-04-18T07:30:07.667Z"
+  },
+  {
+    "id": "9a5fecbd-557c-4d5b-8ae9-c912e9cffa10",
+    "userId": "4b8fb8ed-ce0d-4848-b36b-a723216272d9",
+    "title": "Cloths",
+    "amount": 999.98,
+    "category": "Shopping",
+    "date": "2026-04-18T00:00:00.000Z",
+    "notes": "test",
+    "createdAt": "2026-04-18T07:30:36.581Z"
+  }
+]
